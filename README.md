@@ -8,9 +8,9 @@
 
 I build software for cancer genomics at BC Cancer's Michael Smith Genome Sciences Centre. I'm particularly interested in machine learning for biology, 3D genome architecture, and what happens to life beyond Earth.
 
-[![Portfolio](https://img.shields.io/badge/🔭_Portfolio-hrrysprk.com-blueviolet?style=for-the-badge)](https://hrrysprk.com)
-[![Email](assets/badges/email.svg)](mailto:808harpreet@gmail.com)
-[![Instagram](https://img.shields.io/badge/@hrrysprk-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/hrrysprk)
+[![WEBSITE](assets/badges/website.svg)](https://hrrysprk.com)
+[![EMAIL](assets/badges/email.svg)](mailto:808harpreet@gmail.com)
+[![INSTAGRAM](assets/badges/instagram.svg)](https://instagram.com/hrrysprk)
 
 </div>
 
