@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="102" height="20" role="img" aria-label="SoundCloud">
+<title>SoundCloud</title>
+<rect width="102" height="20" rx="3" fill="#ff5500"/>
+<path stroke="white" stroke-linecap="round" d="M5 11v2m2-4v5m2-6v6m2-8v8"/>
+<path fill="white" d="M12.5 5.5A5 5 0 0 1 19 9a3 3 0 1 1 1 6h-7.5Z"/>
+<text x="62" y="14" text-anchor="middle" fill="white" font-family="Verdana,Arial,sans-serif" font-size="11">SoundCloud</text></svg>
