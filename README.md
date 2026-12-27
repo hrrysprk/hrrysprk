@@ -8,7 +8,7 @@
 I build software for cancer genomics at BC Cancer's Michael Smith Genome Sciences Centre. I'm particularly interested in machine learning for biology, 3D genome architecture, and what happens to life beyond Earth.
 
 [![Portfolio](https://img.shields.io/badge/🔭_Portfolio-hrrysprk.com-blueviolet?style=for-the-badge)](https://hrrysprk.com)
-[![Email](https://img.shields.io/badge/Email-808harpreet@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:808harpreet@gmail.com)
+[![Email](https://img.shields.io/badge/808harpreet@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:808harpreet@gmail.com)
 [![Instagram](https://img.shields.io/badge/@hrrysprk-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/hrrysprk)
 
 </div>
@@ -19,11 +19,11 @@ I build software for cancer genomics at BC Cancer's Michael Smith Genome Science
 
 💼 &nbsp; Computational Biologist, Software Development @ **Michael Smith Genome Sciences Centre, BC Cancer**  
 🎓 &nbsp; Master of Data Science @ **UBC**  
-🎓 &nbsp; BS-MS dual degree (Bachelor and Master of Science), Biological Sciences @ **IISER Mohali**  
+🎓 &nbsp; Bachelor and Master of Science, Biological Sciences @ **IISER Mohali**  
 🔬 &nbsp; 3 peer-reviewed publications in *npj Aging*, *BMC Genomics* & *Genetics*  
 🌱 &nbsp; Building **genomics pipelines** and **ML tools**, and exploring **LLM agents** and **RAG**  
 🎹 &nbsp; After hours, I make beats while the pipelines run  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![SoundCloud](https://img.shields.io/badge/SoundCloud-FF5500?style=flat&logo=soundcloud&logoColor=white)](https://soundcloud.com/h4rrye) [![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=flat&logo=spotify&logoColor=white)](https://open.spotify.com/artist/4rjoncFFlCXRsbwdpfOd1q)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![SoundCloud](https://img.shields.io/badge/SoundCloud-FF5500?style=flat&logo=soundcloud&logoColor=white&cacheSeconds=3600)](https://soundcloud.com/h4rrye) [![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=flat&logo=spotify&logoColor=white)](https://open.spotify.com/artist/4rjoncFFlCXRsbwdpfOd1q)
 
 ---
 
@@ -57,7 +57,7 @@ I build software for cancer genomics at BC Cancer's Michael Smith Genome Science
 2. [**Biased visibility in Hi-C datasets marks dynamically regulated condensed and decondensed chromatin states genome-wide**](https://link.springer.com/article/10.1186/s12864-020-6580-6)  
    <sub>Keerthivasan Raanin Chandradoss\*, Prashanth Kumar Guthikonda\*, Srinivas Kethavath, Monika Dass, **Harpreet Singh**, Rakhee Nayak, Sreenivasulu Kurukuti, Kuljeet Singh Sandhu<br/>*BMC Genomics*, 2020</sub>
 3. [**Evolutionary loss of genomic proximity to CNEs impacted gene expression dynamics during mammalian brain development**](https://pmc.ncbi.nlm.nih.gov/articles/PMC6456320/)  
-   <sub>**Harpreet Singh**, Keerthivasan Raanin Chandradoss, Mohan Lal, Meenakshi Bagadia, Yachna Jain, Kuljeet Singh Sandhu<br/>*Genetics*, 2019</sub>
+   <sub>Meenakshi Bagadia, Keerthivasan Raanin Chandradoss, Yachna Jain, **Harpreet Singh**, Mohan Lal, Kuljeet Singh Sandhu<br/>*Genetics*, 2019</sub>
 
 <sub>\* equal contribution</sub>
 
@@ -75,9 +75,9 @@ I build software for cancer genomics at BC Cancer's Michael Smith Genome Science
 
 **Viz & Frontend** &nbsp;&nbsp; ![Three.js](https://img.shields.io/badge/Three.js-000?style=flat&logo=threedotjs&logoColor=white) ![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=flat&logo=d3dotjs&logoColor=white) ![SvelteKit](https://img.shields.io/badge/SvelteKit-FF3E00?style=flat&logo=svelte&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white)
 
-**Pipelines & Cloud** &nbsp;&nbsp; ![Nextflow](https://img.shields.io/badge/Nextflow-0DC09D?style=flat&logo=nextflow&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white) ![Singularity](https://img.shields.io/badge/Singularity-6B48FF?style=flat&logoColor=white) ![Slurm](https://img.shields.io/badge/Slurm-1F6FB2?style=flat&logoColor=white) ![SGE](https://img.shields.io/badge/SGE-555555?style=flat&logoColor=white)
+**Pipelines & Cloud** &nbsp;&nbsp; ![Nextflow](https://img.shields.io/badge/Nextflow-0DC09D?style=flat&logo=nextflow&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white) ![Singularity](https://img.shields.io/badge/Singularity-6B48FF?style=flat&logoColor=white) ![Slurm](https://img.shields.io/badge/Slurm-1F6FB2?style=flat) ![SGE](https://img.shields.io/badge/SGE-555555?style=flat)
 
-**AI Dev** &nbsp;&nbsp; ![Claude](https://img.shields.io/badge/Claude-D4A27F?style=flat&logo=anthropic&logoColor=white) ![Kiro](https://img.shields.io/badge/Kiro_IDE-6B48FF?style=flat&logoColor=white) ![Grok Build](https://img.shields.io/badge/Grok_Build-000000?style=flat&logoColor=white) ![Grok](https://img.shields.io/badge/Grok-000000?style=flat&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/Copilot-000000?style=flat&logo=github&logoColor=white)
+**AI Dev** &nbsp;&nbsp; ![Claude](https://img.shields.io/badge/Claude-D4A27F?style=flat&logo=anthropic&logoColor=white) ![Kiro](https://img.shields.io/badge/Kiro_IDE-6B48FF?style=flat&logoColor=white) ![Grok Build](https://img.shields.io/badge/Grok_Build-000000?style=flat) ![Grok](https://img.shields.io/badge/Grok-000000?style=flat) ![GitHub Copilot](https://img.shields.io/badge/Copilot-000000?style=flat&logo=github&logoColor=white)
 
 </div>
 
