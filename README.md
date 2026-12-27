@@ -24,7 +24,7 @@ I build software for cancer genomics at BC Cancer's Michael Smith Genome Science
 🔬 &nbsp; 3 peer-reviewed publications in *npj Aging*, *BMC Genomics* & *Genetics*  
 🌱 &nbsp; Building **genomics pipelines** and **ML tools**, and exploring **LLM agents** and **RAG**  
 🎹 &nbsp; After hours, I make beats while the pipelines run  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![SoundCloud](https://img.shields.io/badge/SoundCloud-FF5500?style=flat&logo=soundcloud&logoColor=white&cacheSeconds=3600)](https://soundcloud.com/h4rrye) [![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=flat&logo=spotify&logoColor=white)](https://open.spotify.com/artist/4rjoncFFlCXRsbwdpfOd1q)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![SoundCloud](assets/badges/soundcloud.svg)](https://soundcloud.com/h4rrye) [![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=flat&logo=spotify&logoColor=white)](https://open.spotify.com/artist/4rjoncFFlCXRsbwdpfOd1q)
 
 ---
 
