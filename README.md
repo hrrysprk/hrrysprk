@@ -5,7 +5,7 @@
 
 **Computational Biologist · ML Engineer · Musician**
 
-I build software for cancer genomics at BC Cancer's Michael Smith Genome Sciences Centre. I'm particularly interested in machine learning for biology, 3D genome architecture, and what happens to life beyond Earth. After hours, I make beats as **hrrysprk**: [SoundCloud](https://soundcloud.com/h4rrye) · [Spotify](https://open.spotify.com/artist/4rjoncFFlCXRsbwdpfOd1q)
+I build software for cancer genomics at BC Cancer's Michael Smith Genome Sciences Centre. I'm particularly interested in machine learning for biology, 3D genome architecture, and what happens to life beyond Earth.
 
 [![Portfolio](https://img.shields.io/badge/🔭_Portfolio-hrrysprk.com-blueviolet?style=for-the-badge)](https://hrrysprk.com)
 [![Email](https://img.shields.io/badge/Email-808harpreet@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:808harpreet@gmail.com)
@@ -18,11 +18,12 @@ I build software for cancer genomics at BC Cancer's Michael Smith Genome Science
 ### About Me
 
 💼 &nbsp; Computational Biologist, Software Development @ **Michael Smith Genome Sciences Centre, BC Cancer**  
-🎓 &nbsp; MDS @ **UBC** · BS-MS Biological Sciences @ **IISER Mohali**  
+🎓 &nbsp; Master of Data Science @ **UBC**  
+🎓 &nbsp; BS-MS dual degree (Bachelor and Master of Science), Biological Sciences @ **IISER Mohali**  
 🔬 &nbsp; 3 peer-reviewed publications in *npj Aging*, *BMC Genomics* & *Genetics*  
 🌱 &nbsp; Building **genomics pipelines** and **ML tools**, and exploring **LLM agents** and **RAG**  
-🤖 &nbsp; AI-assisted development: Claude, Kiro IDE, Cursor Agent, multi-model validation  
-🎹 &nbsp; I make music when the pipelines are running  
+🎹 &nbsp; After hours, I make beats while the pipelines run  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![SoundCloud](https://img.shields.io/badge/SoundCloud-FF5500?style=flat&logo=soundcloud&logoColor=white)](https://soundcloud.com/h4rrye) [![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=flat&logo=spotify&logoColor=white)](https://open.spotify.com/artist/4rjoncFFlCXRsbwdpfOd1q)
 
 ---
 
@@ -30,30 +31,35 @@ I build software for cancer genomics at BC Cancer's Michael Smith Genome Science
 
 *Internal code, so no public repos.*
 
-- ⚡ Cut a germline variant pipeline's runtime from ~11 hours to under 5 minutes
-- 🧪 Built the production wrapper for **FFPErase**, a tool that flags FFPE artifacts in tumour samples
-- 🎯 Prototyped an ML model that triages RNA fusion calls for review (`CatBoost` `SHAP`)
-- 🧩 Developing a variant annotation service with `VEP`, `dbNSFP` and `AlphaMissense` (in testing)
+- Cut a germline variant pipeline's runtime from ~11 hours to under 5 minutes
+- Built the production wrapper for **FFPErase**, a tool that flags FFPE artifacts in tumour samples
+- Prototyped an ML model that triages RNA fusion calls for review (`CatBoost` `SHAP`)
+- Developing a variant annotation service with `VEP`, `dbNSFP` and `AlphaMissense` (in testing)
 
 ---
 
 ### 🛰️ Projects
 
-| | Project | Description | Stack |
-|---|---------|-------------|-------|
-| 🧬 | [**GenBrowser**](https://hrrysprk.github.io/genBrowser/) | Interactive 3D chromosome visualization with a novel surface accessibility algorithm | `Three.js` `TypeScript` `Vite` |
-| 🔗 | [**ChromApipe**](https://github.com/hrrysprk/chromApipe) | Cloud-native bioinformatics pipeline for chromosome accessibility analysis | `Nextflow` `Python` `AWS Batch` `Docker` |
-| 🚀 | [**spaceGen**](https://github.com/hrrysprk/spaceGen) | ML pipeline investigating how microgravity rewires gene expression in brain tissue (in progress) | `Python` `Scanpy` `MLflow` `MuData` |
-| ⛏️ | [**MineScope**](https://github.com/hrrysprk/MineScope) | Multi-modal mining microbiome platform integrating metagenomics, LiDAR terrain, and soil chemistry for AMD risk analysis | `Nextflow` `Python` `MetaPathways` `D3.js` |
-| 📜 | [**PolicyLens**](https://github.com/tanav2202/PolicyLens) | LLM-powered course policy QA system with intent classification and structured fact retrieval | `FastAPI` `React` `TypeScript` `Ollama` |
+| Project | Description | Stack |
+|---------|-------------|-------|
+| [**GenBrowser**](https://hrrysprk.github.io/genBrowser/) | Interactive 3D chromosome visualization with a novel surface accessibility algorithm | `Three.js` `TypeScript` `Vite` |
+| [**ChromApipe**](https://github.com/hrrysprk/chromApipe) | Cloud-native bioinformatics pipeline for chromosome accessibility analysis | `Nextflow` `Python` `AWS Batch` `Docker` |
+| [**spaceGen**](https://github.com/hrrysprk/spaceGen) | ML pipeline investigating how microgravity rewires gene expression in brain tissue (in progress) | `Python` `Scanpy` `MLflow` `MuData` |
+| [**MineScope**](https://github.com/hrrysprk/MineScope) | Multi-modal mining microbiome platform integrating metagenomics, LiDAR terrain, and soil chemistry for AMD risk analysis | `Nextflow` `Python` `MetaPathways` `D3.js` |
+| [**PolicyLens**](https://github.com/tanav2202/PolicyLens) | LLM-powered course policy QA system with intent classification and structured fact retrieval | `FastAPI` `React` `TypeScript` `Ollama` |
 
 ---
 
 ### 📄 Publications
 
-- [**Convergent evolution of a genomic rearrangement may explain cancer resistance in hystrico- and sciuromorpha rodents**](https://www.nature.com/articles/s41514-021-00072-9), *npj Aging*, 2021
-- [**Biased visibility in Hi-C datasets marks dynamically regulated condensed and decondensed chromatin states genome-wide**](https://link.springer.com/article/10.1186/s12864-020-6580-6), *BMC Genomics*, 2020
-- [**Evolutionary loss of genomic proximity to CNEs impacted gene expression dynamics during mammalian brain development**](https://pmc.ncbi.nlm.nih.gov/articles/PMC6456320/), *Genetics*, 2019
+1. [**Convergent evolution of a genomic rearrangement may explain cancer resistance in hystrico- and sciuromorpha rodents**](https://www.nature.com/articles/s41514-021-00072-9)  
+   <sub>Yachna Jain\*, Keerthivasan Raanin Chandradoss\*, Anjoom A. V.\*, Jui Bhattacharya, Mohan Lal, Meenakshi Bagadia, **Harpreet Singh**, Kuljeet Singh Sandhu<br/>*npj Aging and Mechanisms of Disease*, 2021</sub>
+2. [**Biased visibility in Hi-C datasets marks dynamically regulated condensed and decondensed chromatin states genome-wide**](https://link.springer.com/article/10.1186/s12864-020-6580-6)  
+   <sub>Keerthivasan Raanin Chandradoss\*, Prashanth Kumar Guthikonda\*, Srinivas Kethavath, Monika Dass, **Harpreet Singh**, Rakhee Nayak, Sreenivasulu Kurukuti, Kuljeet Singh Sandhu<br/>*BMC Genomics*, 2020</sub>
+3. [**Evolutionary loss of genomic proximity to CNEs impacted gene expression dynamics during mammalian brain development**](https://pmc.ncbi.nlm.nih.gov/articles/PMC6456320/)  
+   <sub>**Harpreet Singh**, Keerthivasan Raanin Chandradoss, Mohan Lal, Meenakshi Bagadia, Yachna Jain, Kuljeet Singh Sandhu<br/>*Genetics*, 2019</sub>
+
+<sub>\* equal contribution</sub>
 
 ---
 
@@ -69,9 +75,9 @@ I build software for cancer genomics at BC Cancer's Michael Smith Genome Science
 
 **Viz & Frontend** &nbsp;&nbsp; ![Three.js](https://img.shields.io/badge/Three.js-000?style=flat&logo=threedotjs&logoColor=white) ![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=flat&logo=d3dotjs&logoColor=white) ![SvelteKit](https://img.shields.io/badge/SvelteKit-FF3E00?style=flat&logo=svelte&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white)
 
-**Pipelines & Cloud** &nbsp;&nbsp; ![Nextflow](https://img.shields.io/badge/Nextflow-0DC09D?style=flat&logo=nextflow&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white) ![Singularity](https://img.shields.io/badge/Singularity-6B48FF?style=flat&logoColor=white)
+**Pipelines & Cloud** &nbsp;&nbsp; ![Nextflow](https://img.shields.io/badge/Nextflow-0DC09D?style=flat&logo=nextflow&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white) ![Singularity](https://img.shields.io/badge/Singularity-6B48FF?style=flat&logoColor=white) ![Slurm](https://img.shields.io/badge/Slurm-1F6FB2?style=flat&logoColor=white) ![SGE](https://img.shields.io/badge/SGE-555555?style=flat&logoColor=white)
 
-**AI Dev** &nbsp;&nbsp; ![Claude](https://img.shields.io/badge/Claude-D4A27F?style=flat&logo=anthropic&logoColor=white) ![Kiro](https://img.shields.io/badge/Kiro_IDE-6B48FF?style=flat&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/Copilot-000000?style=flat&logo=github&logoColor=white)
+**AI Dev** &nbsp;&nbsp; ![Claude](https://img.shields.io/badge/Claude-D4A27F?style=flat&logo=anthropic&logoColor=white) ![Kiro](https://img.shields.io/badge/Kiro_IDE-6B48FF?style=flat&logoColor=white) ![Grok Build](https://img.shields.io/badge/Grok_Build-000000?style=flat&logoColor=white) ![Grok](https://img.shields.io/badge/Grok-000000?style=flat&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/Copilot-000000?style=flat&logo=github&logoColor=white)
 
 </div>
 
@@ -82,7 +88,6 @@ I build software for cancer genomics at BC Cancer's Michael Smith Genome Science
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=hrrysprk&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
 </a>
 <br/><br/>
-<img src="https://media2.giphy.com/media/63KSkfpPanZkndVH4G/giphy.gif" width="300"/>
 
 *From chromosomes to constellations: decoding biology, one pipeline at a time.* 🧬✨
 
