@@ -92,7 +92,7 @@ I build software for cancer genomics at BC Cancer's Michael Smith Genome Science
 <br/><br/>
 
 
-*From chromosomes to constellations: decoding biology, one pipeline at a time.* 🧬✨
+*From chromosomes to constellations: decoding biology, one pipeline at a time.* 🧬✨ <br> <br>
 <img src="github_banner.png" alt="Chromatin unwinding into DNA and a spatial network" width="100%"/>
 
 </div>
