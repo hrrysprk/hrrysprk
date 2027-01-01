@@ -33,8 +33,8 @@ I build software for cancer genomics at BC Cancer's Michael Smith Genome Science
 *Internal code, so no public repos.*
 
 - Cut a germline variant pipeline's runtime from ~11 hours to under 5 minutes
-- Built the production wrapper for **FFPErase**, a tool that flags FFPE artifacts in tumour samples
-- Prototyped an ML model that triages RNA fusion calls for review (`CatBoost` `SHAP`)
+- Built the production pipeline for **FFPErase**, a tool that flags FFPE artifacts in tumour samples
+- Developing an ML model that triages RNA fusion calls for review (`CatBoost` `SHAP`)
 - Developing a variant annotation service with `VEP`, `dbNSFP` and `AlphaMissense` (in testing)
 
 ---
@@ -46,6 +46,7 @@ I build software for cancer genomics at BC Cancer's Michael Smith Genome Science
 | [**GenBrowser**](https://hrrysprk.github.io/genBrowser/)  | Interactive 3D chromosome visualization with a novel surface accessibility algorithm | `Three.js` `TypeScript` `Vite`             |
 | [**ChromApipe**](https://github.com/hrrysprk/chromApipe)  | Cloud-native bioinformatics pipeline for chromosome accessibility analysis | `Nextflow` `Python` `AWS Batch` `Docker`   |
 | [**spaceGen**](https://github.com/hrrysprk/spaceGen)      | ML pipeline investigating how microgravity rewires gene expression in brain tissue (in progress) | `Python` `Scanpy` `MLflow` `MuData`        |
+| **Security API Classification** (MDS capstone)             | Transformer ML to classify API endpoints for a cybersecurity industry partner (private code) | `CodeBERT` `MiniLM` `UMAP` `HDBSCAN`       |
 | [**MineScope**](https://hrrysprk.github.io/MineScope)    | Multi-modal mining microbiome platform integrating metagenomics, LiDAR terrain, and soil chemistry for AMD risk analysis | `Nextflow` `Python` `MetaPathways` `D3.js` |
 | [**PolicyLens**](https://github.com/tanav2202/PolicyLens) | LLM-powered course policy QA system with intent classification and structured fact retrieval | `FastAPI` `React` `TypeScript` `Ollama`    |
 
